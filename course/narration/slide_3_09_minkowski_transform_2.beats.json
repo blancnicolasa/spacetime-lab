@@ -1,0 +1,14 @@
+{
+ "take": "take_1",
+ "audio_seconds": 118.1226875,
+ "beats": {
+  "observers": 0.0,
+  "first_reading": 19.26,
+  "grid": 41.06,
+  "boost": 62.36,
+  "second_reading": 66.84,
+  "both_right": 87.78,
+  "length": 97.78,
+  "reunion": 105.98
+ }
+}

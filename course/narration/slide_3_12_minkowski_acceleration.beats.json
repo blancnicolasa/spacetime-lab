@@ -1,0 +1,21 @@
+{
+ "take": "take_1",
+ "audio_seconds": 251.3706875,
+ "beats": {
+  "triangle": 14.06,
+  "sum": 34.88,
+  "one_chord": 51.72,
+  "inset": 62.18,
+  "two_chords": 92.24,
+  "look": 109.06,
+  "curve_end": 126.44,
+  "four_chords": 134.74,
+  "step_down": 143.32,
+  "eight_chords": 177.6,
+  "integral": 189.06,
+  "worldline_pass": 199.8,
+  "turn": 204.2,
+  "back": 211.7,
+  "lesson": 224.9
+ }
+}

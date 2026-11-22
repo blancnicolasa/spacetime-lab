@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use Spacetime Lab or the course Discover Spacetime in 1+1 Dimensions, please cite it as below."
+title: "Spacetime Lab: spacetime diagrams and narrated animations for teaching relativity"
+type: software
+authors:
+  - family-names: Blanc
+    given-names: Nicolas A.
+version: 0.1.0
+date-released: 2026-11-15
+license: MIT
+repository-code: "https://github.com/blancnicolasa/spacetime-lab"
+url: "https://github.com/blancnicolasa/spacetime-lab"
+keywords:
+  - relativity
+  - spacetime diagram
+  - Minkowski spacetime
+  - Schwarzschild metric
+  - physics education
+  - animation
+abstract: >-
+  A Python library for drawing spacetime diagrams (observers, light cones,
+  worldlines and the metric's hyperbolas under Galilean shears, Lorentz
+  boosts and a 1+1D Schwarzschild metric) and rendering them as narrated
+  teaching videos, with a complete worked course, "Discover Spacetime in
+  1+1 Dimensions: From Galileo to Einstein's gravity".
+references:
+  - type: video
+    title: "Discover Spacetime in 1+1 Dimensions: From Galileo to Einstein's gravity"
+    authors:
+      - family-names: Blanc
+        given-names: Nicolas A.
+    year: 2026
+    url: "https://www.youtube.com/watch?v=_al6HVy9toc"
+    license: CC-BY-4.0

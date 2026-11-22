@@ -1,0 +1,23 @@
+{
+ "take": "take_1",
+ "audio_seconds": 147.5413125,
+ "beats": {
+  "focus_intro_left": 5.1,
+  "focus_intro_right": 6.98,
+  "b": 8.96,
+  "accelerated": 17.12,
+  "tangent": 20.87,
+  "focus_dots_right": 40.36,
+  "swings": 48.64,
+  "focus_slide_left": 55.4,
+  "focus_slide_right": 63.82,
+  "spatial": 70.04,
+  "spatial_swings": 80.28,
+  "focus_red_left": 82.42,
+  "focus_red_right": 86.48,
+  "focus_red_both": 90.78,
+  "temporal": 103.8,
+  "temporal_swings": 113.9,
+  "ending": 125.0
+ }
+}

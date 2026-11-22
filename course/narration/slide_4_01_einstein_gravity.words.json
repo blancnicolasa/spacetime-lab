@@ -1,0 +1,943 @@
+{
+ "take": "take_1",
+ "model": "small",
+ "language": "en",
+ "source": "Whisper's times, the script's words",
+ "words": [
+  {
+   "text": "Special",
+   "start": 2.76,
+   "end": 3.76
+  },
+  {
+   "text": "relativity",
+   "start": 3.76,
+   "end": 4.36
+  },
+  {
+   "text": "describes",
+   "start": 4.36,
+   "end": 5.26
+  },
+  {
+   "text": "nature",
+   "start": 5.26,
+   "end": 5.94
+  },
+  {
+   "text": "far",
+   "start": 5.94,
+   "end": 6.72
+  },
+  {
+   "text": "more",
+   "start": 6.72,
+   "end": 6.94
+  },
+  {
+   "text": "precisely",
+   "start": 6.94,
+   "end": 7.44
+  },
+  {
+   "text": "than",
+   "start": 7.44,
+   "end": 7.96
+  },
+  {
+   "text": "Newton's",
+   "start": 7.96,
+   "end": 8.6
+  },
+  {
+   "text": "mechanics.",
+   "start": 8.6,
+   "end": 9.16
+  },
+  {
+   "text": "Yet",
+   "start": 10.28,
+   "end": 10.68
+  },
+  {
+   "text": "Einstein",
+   "start": 10.68,
+   "end": 11.56
+  },
+  {
+   "text": "was",
+   "start": 11.56,
+   "end": 11.96
+  },
+  {
+   "text": "not",
+   "start": 11.96,
+   "end": 12.18
+  },
+  {
+   "text": "satisfied.",
+   "start": 12.18,
+   "end": 12.78
+  },
+  {
+   "text": "He",
+   "start": 14.24,
+   "end": 14.62
+  },
+  {
+   "text": "realized",
+   "start": 14.62,
+   "end": 15.06
+  },
+  {
+   "text": "that",
+   "start": 15.06,
+   "end": 15.52
+  },
+  {
+   "text": "something",
+   "start": 15.52,
+   "end": 15.86
+  },
+  {
+   "text": "was",
+   "start": 15.86,
+   "end": 16.26
+  },
+  {
+   "text": "missing",
+   "start": 16.26,
+   "end": 16.7
+  },
+  {
+   "text": "in",
+   "start": 16.7,
+   "end": 17.3
+  },
+  {
+   "text": "Newton's",
+   "start": 17.3,
+   "end": 17.86
+  },
+  {
+   "text": "gravity:",
+   "start": 17.86,
+   "end": 18.34
+  },
+  {
+   "text": "a",
+   "start": 19.4,
+   "end": 19.6
+  },
+  {
+   "text": "free-falling",
+   "start": 19.6,
+   "end": 20.4
+  },
+  {
+   "text": "observer",
+   "start": 20.4,
+   "end": 20.7
+  },
+  {
+   "text": "feels",
+   "start": 20.7,
+   "end": 21.24
+  },
+  {
+   "text": "no",
+   "start": 21.24,
+   "end": 21.48
+  },
+  {
+   "text": "acceleration",
+   "start": 21.48,
+   "end": 22.16
+  },
+  {
+   "text": "at",
+   "start": 22.16,
+   "end": 22.46
+  },
+  {
+   "text": "all,",
+   "start": 22.46,
+   "end": 22.74
+  },
+  {
+   "text": "unlike",
+   "start": 23.66,
+   "end": 24.16
+  },
+  {
+   "text": "an",
+   "start": 24.16,
+   "end": 24.38
+  },
+  {
+   "text": "observer",
+   "start": 24.38,
+   "end": 24.84
+  },
+  {
+   "text": "in",
+   "start": 24.84,
+   "end": 25.48
+  },
+  {
+   "text": "an",
+   "start": 25.48,
+   "end": 25.6
+  },
+  {
+   "text": "accelerating",
+   "start": 25.6,
+   "end": 26.06
+  },
+  {
+   "text": "car.",
+   "start": 26.06,
+   "end": 26.64
+  },
+  {
+   "text": "He",
+   "start": 27.64,
+   "end": 28.38
+  },
+  {
+   "text": "later",
+   "start": 28.38,
+   "end": 28.64
+  },
+  {
+   "text": "called",
+   "start": 28.64,
+   "end": 28.98
+  },
+  {
+   "text": "it",
+   "start": 28.98,
+   "end": 29.34
+  },
+  {
+   "text": "the",
+   "start": 29.34,
+   "end": 30.18
+  },
+  {
+   "text": "happiest",
+   "start": 30.18,
+   "end": 30.54
+  },
+  {
+   "text": "thought",
+   "start": 30.54,
+   "end": 30.86
+  },
+  {
+   "text": "of",
+   "start": 30.86,
+   "end": 31.02
+  },
+  {
+   "text": "his",
+   "start": 31.02,
+   "end": 31.2
+  },
+  {
+   "text": "life.",
+   "start": 31.2,
+   "end": 31.58
+  },
+  {
+   "text": "It",
+   "start": 32.46,
+   "end": 33.2
+  },
+  {
+   "text": "took",
+   "start": 33.2,
+   "end": 33.44
+  },
+  {
+   "text": "him",
+   "start": 33.44,
+   "end": 33.72
+  },
+  {
+   "text": "eight",
+   "start": 33.72,
+   "end": 34.36
+  },
+  {
+   "text": "more",
+   "start": 34.36,
+   "end": 34.68
+  },
+  {
+   "text": "years",
+   "start": 34.68,
+   "end": 35.04
+  },
+  {
+   "text": "to",
+   "start": 35.04,
+   "end": 35.26
+  },
+  {
+   "text": "complete",
+   "start": 35.26,
+   "end": 35.66
+  },
+  {
+   "text": "his",
+   "start": 35.66,
+   "end": 35.94
+  },
+  {
+   "text": "general",
+   "start": 35.94,
+   "end": 36.34
+  },
+  {
+   "text": "theory",
+   "start": 36.34,
+   "end": 36.82
+  },
+  {
+   "text": "of",
+   "start": 36.82,
+   "end": 37.12
+  },
+  {
+   "text": "relativity.",
+   "start": 37.12,
+   "end": 37.68
+  },
+  {
+   "text": "In",
+   "start": 39.1,
+   "end": 39.34
+  },
+  {
+   "text": "short,",
+   "start": 39.34,
+   "end": 39.74
+  },
+  {
+   "text": "mass",
+   "start": 40.36,
+   "end": 40.66
+  },
+  {
+   "text": "and",
+   "start": 40.66,
+   "end": 40.96
+  },
+  {
+   "text": "energy",
+   "start": 40.96,
+   "end": 41.42
+  },
+  {
+   "text": "curve",
+   "start": 41.42,
+   "end": 41.88
+  },
+  {
+   "text": "spacetime.",
+   "start": 41.88,
+   "end": 42.64
+  },
+  {
+   "text": "His",
+   "start": 43.96,
+   "end": 44.26
+  },
+  {
+   "text": "field",
+   "start": 44.26,
+   "end": 44.56
+  },
+  {
+   "text": "equations,",
+   "start": 44.56,
+   "end": 45.16
+  },
+  {
+   "text": "once",
+   "start": 45.66,
+   "end": 46.28
+  },
+  {
+   "text": "solved,",
+   "start": 46.28,
+   "end": 46.72
+  },
+  {
+   "text": "give",
+   "start": 47.42,
+   "end": 47.76
+  },
+  {
+   "text": "the",
+   "start": 47.76,
+   "end": 47.98
+  },
+  {
+   "text": "metric",
+   "start": 47.98,
+   "end": 48.42
+  },
+  {
+   "text": "of",
+   "start": 48.42,
+   "end": 48.76
+  },
+  {
+   "text": "that",
+   "start": 48.76,
+   "end": 48.96
+  },
+  {
+   "text": "spacetime.",
+   "start": 48.96,
+   "end": 49.62
+  },
+  {
+   "text": "They",
+   "start": 51.26,
+   "end": 52.02
+  },
+  {
+   "text": "are",
+   "start": 52.02,
+   "end": 52.22
+  },
+  {
+   "text": "so",
+   "start": 52.22,
+   "end": 52.44
+  },
+  {
+   "text": "complex",
+   "start": 52.44,
+   "end": 52.92
+  },
+  {
+   "text": "that",
+   "start": 52.92,
+   "end": 53.7
+  },
+  {
+   "text": "Einstein",
+   "start": 53.7,
+   "end": 54.08
+  },
+  {
+   "text": "himself",
+   "start": 54.08,
+   "end": 54.46
+  },
+  {
+   "text": "only",
+   "start": 54.46,
+   "end": 55.12
+  },
+  {
+   "text": "found",
+   "start": 55.12,
+   "end": 55.32
+  },
+  {
+   "text": "approximate",
+   "start": 55.32,
+   "end": 55.82
+  },
+  {
+   "text": "solutions.",
+   "start": 55.82,
+   "end": 56.58
+  },
+  {
+   "text": "A",
+   "start": 59.44,
+   "end": 60.2
+  },
+  {
+   "text": "few",
+   "start": 60.2,
+   "end": 60.4
+  },
+  {
+   "text": "weeks",
+   "start": 60.4,
+   "end": 60.68
+  },
+  {
+   "text": "after",
+   "start": 60.68,
+   "end": 61.32
+  },
+  {
+   "text": "he",
+   "start": 61.32,
+   "end": 61.56
+  },
+  {
+   "text": "published",
+   "start": 61.56,
+   "end": 61.84
+  },
+  {
+   "text": "them,",
+   "start": 61.84,
+   "end": 62.26
+  },
+  {
+   "text": "Karl",
+   "start": 63.02,
+   "end": 63.06
+  },
+  {
+   "text": "Schwarzschild",
+   "start": 63.06,
+   "end": 63.76
+  },
+  {
+   "text": "found",
+   "start": 63.76,
+   "end": 64.38
+  },
+  {
+   "text": "the",
+   "start": 64.38,
+   "end": 64.58
+  },
+  {
+   "text": "first",
+   "start": 64.58,
+   "end": 64.84
+  },
+  {
+   "text": "exact",
+   "start": 64.84,
+   "end": 65.26
+  },
+  {
+   "text": "one,",
+   "start": 65.26,
+   "end": 65.62
+  },
+  {
+   "text": "while",
+   "start": 66.18,
+   "end": 66.44
+  },
+  {
+   "text": "serving",
+   "start": 66.44,
+   "end": 66.92
+  },
+  {
+   "text": "as",
+   "start": 66.92,
+   "end": 67.3
+  },
+  {
+   "text": "a",
+   "start": 67.3,
+   "end": 67.46
+  },
+  {
+   "text": "German",
+   "start": 67.46,
+   "end": 67.66
+  },
+  {
+   "text": "soldier",
+   "start": 67.66,
+   "end": 68.12
+  },
+  {
+   "text": "on",
+   "start": 68.12,
+   "end": 68.44
+  },
+  {
+   "text": "the",
+   "start": 68.44,
+   "end": 68.6
+  },
+  {
+   "text": "Russian",
+   "start": 68.6,
+   "end": 68.88
+  },
+  {
+   "text": "front,",
+   "start": 68.88,
+   "end": 69.26
+  },
+  {
+   "text": "during",
+   "start": 69.26,
+   "end": 69.98
+  },
+  {
+   "text": "World",
+   "start": 69.98,
+   "end": 70.24
+  },
+  {
+   "text": "War",
+   "start": 70.24,
+   "end": 70.5
+  },
+  {
+   "text": "I.",
+   "start": 70.5,
+   "end": 70.84
+  },
+  {
+   "text": "It",
+   "start": 71.88,
+   "end": 72.14
+  },
+  {
+   "text": "is",
+   "start": 72.14,
+   "end": 72.32
+  },
+  {
+   "text": "known",
+   "start": 72.32,
+   "end": 72.58
+  },
+  {
+   "text": "as",
+   "start": 72.58,
+   "end": 73.06
+  },
+  {
+   "text": "the",
+   "start": 73.06,
+   "end": 73.18
+  },
+  {
+   "text": "Schwarzschild",
+   "start": 73.18,
+   "end": 73.76
+  },
+  {
+   "text": "metric.",
+   "start": 73.76,
+   "end": 74.1
+  },
+  {
+   "text": "On",
+   "start": 75.06,
+   "end": 75.7
+  },
+  {
+   "text": "screen,",
+   "start": 75.7,
+   "end": 76.02
+  },
+  {
+   "text": "an",
+   "start": 76.76,
+   "end": 76.94
+  },
+  {
+   "text": "observer",
+   "start": 76.94,
+   "end": 77.3
+  },
+  {
+   "text": "falls",
+   "start": 77.3,
+   "end": 77.76
+  },
+  {
+   "text": "freely",
+   "start": 77.76,
+   "end": 78.22
+  },
+  {
+   "text": "in",
+   "start": 78.22,
+   "end": 78.5
+  },
+  {
+   "text": "this",
+   "start": 78.5,
+   "end": 78.72
+  },
+  {
+   "text": "metric,",
+   "start": 78.72,
+   "end": 79.1
+  },
+  {
+   "text": "its",
+   "start": 80.06,
+   "end": 80.46
+  },
+  {
+   "text": "worldline",
+   "start": 80.46,
+   "end": 81.026
+  },
+  {
+   "text": "built",
+   "start": 81.026,
+   "end": 81.34
+  },
+  {
+   "text": "step",
+   "start": 81.34,
+   "end": 81.7
+  },
+  {
+   "text": "by",
+   "start": 81.7,
+   "end": 81.96
+  },
+  {
+   "text": "step,",
+   "start": 81.96,
+   "end": 82.4
+  },
+  {
+   "text": "crossing",
+   "start": 83.06,
+   "end": 83.46
+  },
+  {
+   "text": "the",
+   "start": 83.46,
+   "end": 83.74
+  },
+  {
+   "text": "worldline",
+   "start": 83.74,
+   "end": 84.24
+  },
+  {
+   "text": "of",
+   "start": 84.24,
+   "end": 84.42
+  },
+  {
+   "text": "an",
+   "start": 84.42,
+   "end": 84.56
+  },
+  {
+   "text": "observer",
+   "start": 84.56,
+   "end": 84.98
+  },
+  {
+   "text": "at",
+   "start": 84.98,
+   "end": 85.32
+  },
+  {
+   "text": "rest.",
+   "start": 85.32,
+   "end": 85.62
+  },
+  {
+   "text": "The",
+   "start": 87.26,
+   "end": 87.9
+  },
+  {
+   "text": "goal",
+   "start": 87.9,
+   "end": 88.14
+  },
+  {
+   "text": "of",
+   "start": 88.14,
+   "end": 88.34
+  },
+  {
+   "text": "this",
+   "start": 88.34,
+   "end": 88.54
+  },
+  {
+   "text": "chapter",
+   "start": 88.54,
+   "end": 88.96
+  },
+  {
+   "text": "is",
+   "start": 88.96,
+   "end": 89.22
+  },
+  {
+   "text": "to",
+   "start": 89.22,
+   "end": 89.4
+  },
+  {
+   "text": "understand",
+   "start": 89.4,
+   "end": 89.8
+  },
+  {
+   "text": "this",
+   "start": 89.8,
+   "end": 90.1
+  },
+  {
+   "text": "picture:",
+   "start": 90.1,
+   "end": 90.52
+  },
+  {
+   "text": "why",
+   "start": 91.28,
+   "end": 91.6
+  },
+  {
+   "text": "the",
+   "start": 91.6,
+   "end": 91.84
+  },
+  {
+   "text": "worldline",
+   "start": 91.84,
+   "end": 92.4
+  },
+  {
+   "text": "of",
+   "start": 92.4,
+   "end": 92.54
+  },
+  {
+   "text": "the",
+   "start": 92.54,
+   "end": 92.7
+  },
+  {
+   "text": "free-falling",
+   "start": 92.7,
+   "end": 93.36
+  },
+  {
+   "text": "observer,",
+   "start": 93.36,
+   "end": 93.88
+  },
+  {
+   "text": "curved",
+   "start": 93.88,
+   "end": 94.88
+  },
+  {
+   "text": "on",
+   "start": 94.88,
+   "end": 95.16
+  },
+  {
+   "text": "the",
+   "start": 95.16,
+   "end": 95.3
+  },
+  {
+   "text": "diagram,",
+   "start": 95.3,
+   "end": 95.8
+  },
+  {
+   "text": "is",
+   "start": 95.8,
+   "end": 96.8
+  },
+  {
+   "text": "the",
+   "start": 96.8,
+   "end": 96.94
+  },
+  {
+   "text": "straight",
+   "start": 96.94,
+   "end": 97.32
+  },
+  {
+   "text": "one",
+   "start": 97.32,
+   "end": 97.56
+  },
+  {
+   "text": "in",
+   "start": 97.56,
+   "end": 97.74
+  },
+  {
+   "text": "spacetime,",
+   "start": 97.74,
+   "end": 98.46
+  },
+  {
+   "text": "while",
+   "start": 98.46,
+   "end": 99.52
+  },
+  {
+   "text": "the",
+   "start": 99.52,
+   "end": 99.74
+  },
+  {
+   "text": "vertical",
+   "start": 99.74,
+   "end": 100.1
+  },
+  {
+   "text": "worldline",
+   "start": 100.1,
+   "end": 100.82
+  },
+  {
+   "text": "of",
+   "start": 100.82,
+   "end": 101.6
+  },
+  {
+   "text": "an",
+   "start": 101.6,
+   "end": 101.78
+  },
+  {
+   "text": "observer",
+   "start": 101.78,
+   "end": 102.2
+  },
+  {
+   "text": "at",
+   "start": 102.2,
+   "end": 102.56
+  },
+  {
+   "text": "rest",
+   "start": 102.56,
+   "end": 102.92
+  },
+  {
+   "text": "is",
+   "start": 102.92,
+   "end": 103.74
+  },
+  {
+   "text": "not.",
+   "start": 103.74,
+   "end": 103.96
+  }
+ ]
+}

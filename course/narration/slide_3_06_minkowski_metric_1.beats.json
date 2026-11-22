@@ -1,0 +1,23 @@
+{
+ "take": "take_1",
+ "audio_seconds": 185.4506875,
+ "beats": {
+  "time_heading": 15.82,
+  "time_equation": 19.36,
+  "time_solution": 28.54,
+  "time_square": 34.5,
+  "time_curves": 51.72,
+  "space_heading": 68.4,
+  "space_equation": 71.96,
+  "space_solution": 79.04,
+  "space_square": 84.52,
+  "space_curves": 94.56,
+  "summary": 107.36,
+  "cone": 118.7,
+  "swing": 128.92,
+  "formula": 141.28,
+  "variable": 156.12,
+  "positive": 167.84,
+  "negative": 173.42
+ }
+}

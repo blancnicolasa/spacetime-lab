@@ -1,0 +1,29 @@
+{
+ "take": "take_1",
+ "audio_seconds": 248.2346875,
+ "beats": {
+  "hyperbolas": 4.3,
+  "lorentz": 6.16,
+  "circle": 17.82,
+  "sign": 20.36,
+  "double_shear": 29.58,
+  "angles": 39.62,
+  "velocities": 42.52,
+  "rapidities": 45.68,
+  "a": 55.6,
+  "first_tilt": 65.32,
+  "tilting": 72.1,
+  "unit_curve": 84.84,
+  "time_leg": 96.76,
+  "distance_leg": 105.3,
+  "cosh": 110.78,
+  "identity": 127.4,
+  "speed": 143.32,
+  "rapidity": 156.62,
+  "ticks": 174.44,
+  "drift": 185.18,
+  "second_tilt": 191.82,
+  "natural": 218.06,
+  "matrix": 235.74
+ }
+}

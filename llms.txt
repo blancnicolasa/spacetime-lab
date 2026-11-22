@@ -1,0 +1,36 @@
+# Spacetime Lab
+
+> A Python library (MIT) for drawing 1+1-dimensional spacetime diagrams and rendering them as narrated teaching videos, with a complete worked course, "Discover Spacetime in 1+1 Dimensions: From Galileo to Einstein's gravity" (CC BY 4.0), by Nicolas A. Blanc.
+
+The library draws observers with their grids, axes, light cones and basis vectors; worldlines and labels; and the metric's hyperbolas. It moves them with Galilean shears, Lorentz boosts (hyperbolic rotations) and a 1+1D Schwarzschild metric. Frames are drawn with Dear PyGui and streamed into ffmpeg. Animations are timed with keyframes, and can be timed from a recorded voice, transcribed by Whisper. The course explains relativity geometry-first: velocity as a direction in spacetime, a change of observer as a shear or a boost, the metric as the device that measures time and distance for every observer, and gravity as free fall in a curved metric.
+
+Key conventions: coordinates are (x, t), with c = 1; diagrams draw time up and space to the right; time is blue, space red; a rapidity eta boosts an observer with set_hyperbolic_transform(eta).
+
+## Docs
+
+- [The video on YouTube](https://www.youtube.com/watch?v=_al6HVy9toc): the full course, 84 minutes
+
+- [README](README.md): installation, external tools (ffmpeg, XeLaTeX, latex/dvipng, Whisper), a first animation, the library's modules, the course scripts, tests and limitations
+- [Course README](course/README.md): the course's chapters and slides, how a slide script is organized, and how the video is made
+
+## Library
+
+- [observer.py](src/spacetime_lab/observer.py): Observer, the frame of reference drawn with its grid, axes and sub-observers; Galilean, Minkowski and Schwarzschild metric layers
+- [geometry.py](src/spacetime_lab/geometry.py): drawable shapes, hyperbolas, labels, pictures, the series' colors
+- [transforms.py](src/spacetime_lab/transforms.py): shear, double shear, rotation, hyperbolic rotation and Schwarzschild matrices
+- [schwarzschild.py](src/spacetime_lab/schwarzschild.py): 1+1D Schwarzschild helpers
+- [animation.py](src/spacetime_lab/animation.py): AnimationRenderer, Keyframes, easings, fades and pulses
+- [narration.py](src/spacetime_lab/narration.py): timing an animation from a recorded voice
+- [latex_text.py](src/spacetime_lab/latex_text.py): labels with $...$ math, typeset by XeLaTeX
+
+## Examples
+
+- [boosted_observer.py](examples/boosted_observer.py): a minimal animation, an observer boosted inside the Minkowski metric
+- [course/examples/](course/examples/): every slide and animation of the course; each docstring explains the physics it shows, and each slide holds its narration script
+- [course/narration/](course/narration/): for each slide, every spoken word of the video with its time in seconds (`<slide>.words.json`), and when each animation beat starts (`<slide>.beats.json`)
+
+## Optional
+
+- [LICENSE](LICENSE): MIT, for all code
+- [course/LICENSE](course/LICENSE): CC BY 4.0, for the course content
+- [CITATION.cff](CITATION.cff): how to cite

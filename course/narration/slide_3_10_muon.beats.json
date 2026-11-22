@@ -1,0 +1,18 @@
+{
+ "take": "take_1",
+ "audio_seconds": 185.4293125,
+ "beats": {
+  "ground": 6.2,
+  "muon": 10.84,
+  "height": 22.48,
+  "ground_time": 33.18,
+  "muon_time": 37.52,
+  "simultaneity": 53.94,
+  "contracted": 63.06,
+  "muon_view": 76.66,
+  "ground_clock": 86.74,
+  "invariant": 98.92,
+  "real_values": 133.16,
+  "survive": 153.04
+ }
+}

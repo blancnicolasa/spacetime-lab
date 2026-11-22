@@ -1,0 +1,42 @@
+# The series' formulas, one per line, as "name: LaTeX", in math mode. Slides
+# write vectors, matrices and systems of equations time first, (t, x).
+#
+# scripts/generate_formulas.py renders each one to picture-gen/<name>.png,
+# which slides place by name. Lines starting with # are comments. The
+# series' colors are defined for use in formulas: \color{time}{...} (blue),
+# \color{space}{...} (red) and \color{rapidity}{...} (purple), and the
+# observers' identity colors, \color{gold}{...} and \color{purple}{...}, as in
+# the diagrams.
+
+# The double shear (slides 3.02, 3.04 and 3.13).
+double_shear: D(\alpha) = \begin{pmatrix} 1 & -\tan\alpha \\ -\tan\alpha & 1 \end{pmatrix}
+
+# The velocity vectors' names in the Euclidean plane (slide 1.03), by their
+# arrows in the diagram.
+velocity_a: \vec{v}_A
+velocity_b: \vec{v}_B
+
+# The mark of one second in the timespace diagram (slide 1.04), where the
+# velocity vector's time component is 1.
+delta_t_one: \Delta t = 1
+
+# One event in two observers' grids (slide_2_02_galilean_transform): the
+# transformation in steps that replace each other in place -- the formula,
+# x_A, t_A and v_B replaced by their values one after the other, the
+# result. Every row carries the same \vphantom, so all the steps share one
+# height and stay aligned as they cross-fade. The diagrams' labels with
+# math are typeset as labels, not here (see spacetime_lab.latex_text).
+galilean_transformation: \begin{cases} t_B = t_A \vphantom{x_A t_A 0} \\ x_B = x_A - v_B\,t_A \vphantom{x_A t_A 0} \end{cases}
+galilean_x: \begin{cases} t_B = t_A \vphantom{x_A t_A 0} \\ x_B = 3 - v_B\,t_A \vphantom{x_A t_A 0} \end{cases}
+galilean_t: \begin{cases} t_B = 2 \vphantom{x_A t_A 0} \\ x_B = 3 - v_B \cdot 2 \vphantom{x_A t_A 0} \end{cases}
+galilean_values: \begin{cases} t_B = 2 \vphantom{x_A t_A 0} \\ x_B = 3 - 1 \cdot 2 \vphantom{x_A t_A 0} \end{cases}
+galilean_result: \begin{cases} t_B = 2\,\text{h} \vphantom{x_A t_A 0} \\ x_B = 1\,\text{km} \vphantom{x_A t_A 0} \end{cases}
+# The formula with one equation in bold, while the narration explains it.
+galilean_time_emphasis: \begin{cases} \boldsymbol{t_B = t_A} \vphantom{x_A t_A 0} \\ x_B = x_A - v_B\,t_A \vphantom{x_A t_A 0} \end{cases}
+galilean_shift_emphasis: \begin{cases} t_B = t_A \vphantom{x_A t_A 0} \\ \boldsymbol{x_B = x_A - v_B\,t_A} \vphantom{x_A t_A 0} \end{cases}
+
+# The Galilean transformation as a shear (slide_2_03_galilean_shear_transform):
+# its matrix, with v_B, then with tan(alpha) in its place -- both share one
+# height, as one replaces the other.
+galilean_matrix: \begin{bmatrix} t_B \\ x_B \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ -v_B & 1 \end{bmatrix} \begin{bmatrix} t_A \\ x_A \end{bmatrix}
+galilean_shear: \begin{bmatrix} t_B \\ x_B \end{bmatrix} = \begin{bmatrix} 1 & 0 \\ -\tan\alpha & 1 \end{bmatrix} \begin{bmatrix} t_A \\ x_A \end{bmatrix}

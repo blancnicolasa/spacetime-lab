@@ -1,0 +1,12 @@
+{
+ "take": "take_1",
+ "audio_seconds": 79.1253125,
+ "beats": {
+  "quote": 14.58,
+  "introduction": 40.84,
+  "galilean": 46.46,
+  "minkowski": 54.28,
+  "schwarzschild": 63.76,
+  "start": 76.54
+ }
+}

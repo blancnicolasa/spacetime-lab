@@ -1,0 +1,13 @@
+{
+ "take": "take_1",
+ "audio_seconds": 134.1226875,
+ "beats": {
+  "legs": 14.36,
+  "secant": 35.96,
+  "sign": 42.62,
+  "shrink": 62.2,
+  "tangent": 91.26,
+  "steep": 103.08,
+  "flat": 110.28
+ }
+}

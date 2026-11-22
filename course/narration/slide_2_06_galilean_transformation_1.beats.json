@@ -1,0 +1,22 @@
+{
+ "take": "take_1",
+ "audio_seconds": 177.3866875,
+ "beats": {
+  "b": 4.44,
+  "accelerated": 11.18,
+  "tangent": 22.48,
+  "swings": 40.68,
+  "slide": 47.52,
+  "faster": 57.94,
+  "clean": 68.72,
+  "spatial": 79.94,
+  "spatial_swings": 90.36,
+  "temporal": 103.32,
+  "temporal_swings": 113.84,
+  "ending": 128.88,
+  "agree": 132.46,
+  "next": 150.5,
+  "history": 157.08,
+  "around": 164.58
+ }
+}

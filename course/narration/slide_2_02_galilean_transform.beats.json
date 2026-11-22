@@ -1,0 +1,22 @@
+{
+ "take": "take_1",
+ "audio_seconds": 124.1173125,
+ "beats": {
+  "galileo": 3.44,
+  "newton": 11.58,
+  "left": 15.94,
+  "a_rest": 20.84,
+  "right": 28.08,
+  "b_rest": 32.68,
+  "same_event": 37.44,
+  "coordinates": 43.32,
+  "time": 49.06,
+  "shift": 59.32,
+  "x_value": 75.06,
+  "t_value": 77.46,
+  "v_value": 80.06,
+  "result": 93.3,
+  "general": 104.4,
+  "powerful": 107.4
+ }
+}

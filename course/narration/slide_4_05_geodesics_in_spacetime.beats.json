@@ -1,0 +1,18 @@
+{
+ "take": "take_1",
+ "audio_seconds": 179.3706875,
+ "beats": {
+  "chain": 25.88,
+  "chord": 45.32,
+  "catch": 51.78,
+  "split": 73.44,
+  "kiss": 84.46,
+  "above": 93.02,
+  "below": 98.74,
+  "both": 105.42,
+  "meet": 112.86,
+  "none": 116.5,
+  "proof": 133.94,
+  "conclusion": 157.92
+ }
+}

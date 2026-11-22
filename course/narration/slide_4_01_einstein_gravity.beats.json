@@ -1,0 +1,12 @@
+{
+ "take": "take_1",
+ "audio_seconds": 105.472,
+ "beats": {
+  "precision": 2.76,
+  "free_fall": 14.24,
+  "curved": 32.46,
+  "solution": 51.26,
+  "illustration": 75.06,
+  "goal": 87.26
+ }
+}

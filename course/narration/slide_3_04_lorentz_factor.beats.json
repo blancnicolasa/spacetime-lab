@@ -1,0 +1,18 @@
+{
+ "take": "take_1",
+ "audio_seconds": 130.56,
+ "beats": {
+  "search": 7.08,
+  "name": 11.64,
+  "double_shear": 15.14,
+  "rescale": 27.72,
+  "way_back": 35.66,
+  "reversible": 46.3,
+  "identity": 56.04,
+  "calculation": 59.56,
+  "product": 70.0,
+  "symmetry": 81.06,
+  "square": 103.1,
+  "factor": 112.18
+ }
+}

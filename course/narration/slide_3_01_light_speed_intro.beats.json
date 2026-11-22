@@ -1,0 +1,26 @@
+{
+ "take": "take_1",
+ "audio_seconds": 250.0693125,
+ "beats": {
+  "maxwell": 1.62,
+  "michelson": 17.12,
+  "light_year": 33.44,
+  "ct": 42.02,
+  "cone": 44.14,
+  "observers": 60.52,
+  "galilean": 80.1,
+  "c_view": 92.8,
+  "verdict": 99.98,
+  "physicists": 105.3,
+  "question": 114.92,
+  "rest": 120.22,
+  "limit": 140.46,
+  "tilt": 158.52,
+  "bisect": 172.0,
+  "shear": 181.0,
+  "both": 192.16,
+  "meaning": 208.44,
+  "tilted": 228.22,
+  "ending": 239.22
+ }
+}

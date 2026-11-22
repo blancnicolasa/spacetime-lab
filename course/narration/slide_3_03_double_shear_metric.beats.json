@@ -1,0 +1,24 @@
+{
+ "take": "take_1",
+ "audio_seconds": 182.1226875,
+ "beats": {
+  "time_heading": 9.86,
+  "time_equation": 12.62,
+  "time_solution": 20.68,
+  "time_square": 24.94,
+  "time_curves": 37.44,
+  "space_heading": 51.88,
+  "space_equation": 56.98,
+  "space_solution": 66.76,
+  "space_square": 73.5,
+  "space_curves": 83.28,
+  "summary": 100.12,
+  "b": 112.88,
+  "shear": 123.82,
+  "short": 128.94,
+  "not_reversible": 143.48,
+  "almost": 159.02,
+  "one_factor": 164.6,
+  "lorentz": 172.1
+ }
+}

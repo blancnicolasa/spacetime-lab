@@ -1,0 +1,27 @@
+{
+ "take": "take_1",
+ "audio_seconds": 201.6213125,
+ "beats": {
+  "minkowski": 0.0,
+  "here": 11.96,
+  "events": 17.96,
+  "from_p": 27.68,
+  "from_q": 36.56,
+  "two": 47.64,
+  "steps": 57.42,
+  "pq": 68.68,
+  "qp": 73.1,
+  "limit": 76.84,
+  "nature": 83.82,
+  "question": 90.04,
+  "reverse": 99.58,
+  "device": 111.18,
+  "build": 130.64,
+  "step": 138.72,
+  "plug": 150.22,
+  "trace": 160.2,
+  "on_reverse": 170.52,
+  "both": 180.16,
+  "not_hyperbola": 188.58
+ }
+}

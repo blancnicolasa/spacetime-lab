@@ -1,0 +1,14 @@
+{
+ "take": "take_1",
+ "audio_seconds": 81.536,
+ "beats": {
+  "time_pulse": 12.48,
+  "space_pulse": 15.64,
+  "race": 21.3,
+  "flows": 27.42,
+  "instant": 31.64,
+  "place": 45.78,
+  "history": 66.96,
+  "steeper": 70.32
+ }
+}

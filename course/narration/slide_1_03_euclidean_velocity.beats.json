@@ -1,0 +1,15 @@
+{
+ "take": "take_1",
+ "audio_seconds": 102.5493125,
+ "beats": {
+  "axes_pulse": 6.26,
+  "trace": 11.56,
+  "time_hidden": 18.22,
+  "vectors": 40.92,
+  "magnitude": 51.42,
+  "steep": 56.64,
+  "steady": 66.08,
+  "direction": 75.98,
+  "closing": 94.64
+ }
+}

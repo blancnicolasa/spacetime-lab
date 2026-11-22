@@ -1,0 +1,12 @@
+{
+ "take": "take_1",
+ "audio_seconds": 68.7573125,
+ "beats": {
+  "round_trip": 9.48,
+  "fix": 18.04,
+  "rescale": 34.62,
+  "counter": 38.6,
+  "lands": 45.56,
+  "heart": 57.76
+ }
+}

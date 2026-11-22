@@ -1,0 +1,20 @@
+Discover Spacetime in 1+1 Dimensions
+Copyright (c) 2026 Nicolas A. Blanc
+
+This folder holds the course built with spacetime_lab. It is under two
+licences:
+
+- The code (the Python files, scripts and tests) is under the MIT License,
+  as the library is: see ../LICENSE.
+
+- The course content (the narration scripts, their timings and
+  transcripts in narration/, the slides' texts and pictures, and the
+  videos made from them) is under the Creative Commons
+  Attribution 4.0 International License (CC BY 4.0):
+  https://creativecommons.org/licenses/by/4.0/
+  You may share and adapt it, also commercially, if you give appropriate
+  credit: "Discover Spacetime in 1+1 Dimensions, by Nicolas A. Blanc",
+  with a link to the source and to the licence, and say what you changed.
+
+The narration's voice recordings are not part of this repository and are
+not licensed.

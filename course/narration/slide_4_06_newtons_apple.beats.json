@@ -1,0 +1,14 @@
+{
+ "take": "take_1",
+ "audio_seconds": 80.6826875,
+ "beats": {
+  "newton": 0.7,
+  "throw": 8.66,
+  "dots": 16.88,
+  "catch": 21.78,
+  "free": 30.44,
+  "push": 38.44,
+  "twin": 49.12,
+  "happy": 67.18
+ }
+}

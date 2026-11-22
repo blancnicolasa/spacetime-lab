@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spacetime-lab"
+version = "0.1.0"
+description = "Spacetime diagrams and narrated animations for teaching relativity"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Nicolas A. Blanc" }]
+license = "MIT"
+license-files = ["LICENSE", "src/spacetime_lab/fonts/OFL.txt"]
+keywords = ["relativity", "spacetime", "minkowski", "physics education", "animation", "dearpygui"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Intended Audience :: Education",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Physics",
+  "Topic :: Multimedia :: Video",
+]
+dependencies = [
+  "dearpygui>=2.3",
+  "numpy>=1.26",
+  "pillow>=10.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/blancnicolasa/spacetime-lab"
+Source = "https://github.com/blancnicolasa/spacetime-lab"
+Video = "https://www.youtube.com/watch?v=_al6HVy9toc"
+
+[project.optional-dependencies]
+# Narrated slides: times a recorded voice with Whisper (see spacetime_lab.narration).
+narration = [
+  "faster-whisper>=1.0",
+]
+dev = [
+  "pytest>=8.0",
+  "ruff>=0.5",
+  "mypy>=1.10",
+  "cmudict>=1.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+spacetime_lab = ["fonts/*.ttf", "fonts/OFL.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

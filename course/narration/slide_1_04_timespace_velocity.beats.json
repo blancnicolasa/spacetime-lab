@@ -1,0 +1,16 @@
+{
+ "take": "take_1",
+ "audio_seconds": 96.512,
+ "beats": {
+  "vector": 17.0,
+  "tangent": 30.26,
+  "sweep": 40.84,
+  "rest": 45.38,
+  "flow": 57.64,
+  "units": 68.54,
+  "speed": 75.1,
+  "closing": 78.74,
+  "surprise": 82.24,
+  "answer": 91.3
+ }
+}

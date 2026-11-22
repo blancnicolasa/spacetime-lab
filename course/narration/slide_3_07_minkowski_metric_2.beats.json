@@ -1,0 +1,13 @@
+{
+ "take": "take_1",
+ "audio_seconds": 75.904,
+ "beats": {
+  "metric": 15.06,
+  "first_segment": 20.74,
+  "second_segment": 39.88,
+  "third_segment": 46.9,
+  "last_segment": 54.94,
+  "ending": 60.32,
+  "labels": 69.28
+ }
+}

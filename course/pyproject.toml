@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "discover-spacetime"
+version = "1.0.0"
+description = "Discover Spacetime in 1+1 Dimensions: a narrated video course on relativity, built with spacetime_lab"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Nicolas A. Blanc" }]
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE"]
+dependencies = [
+  "spacetime-lab",
+]
+
+[project.urls]
+Homepage = "https://github.com/blancnicolasa/spacetime-lab/tree/main/course"
+Source = "https://github.com/blancnicolasa/spacetime-lab"
+Video = "https://www.youtube.com/watch?v=_al6HVy9toc"
+
+[project.optional-dependencies]
+narration = [
+  "spacetime-lab[narration]",
+]
+dev = [
+  "pytest>=8.0",
+  "cmudict>=1.0",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

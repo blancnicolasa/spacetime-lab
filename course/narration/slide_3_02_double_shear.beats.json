@@ -1,0 +1,12 @@
+{
+ "take": "take_1",
+ "audio_seconds": 72.6826875,
+ "beats": {
+  "double_shear": 12.48,
+  "grid": 28.86,
+  "counter": 34.44,
+  "not_expected": 43.92,
+  "scaling": 52.9,
+  "second_problem": 67.62
+ }
+}

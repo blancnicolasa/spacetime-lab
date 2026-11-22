@@ -1,0 +1,12 @@
+{
+ "take": "take_1",
+ "audio_seconds": 77.4613125,
+ "beats": {
+  "chain": 0.0,
+  "first_boost": 17.9,
+  "second_boost": 35.88,
+  "third_boost": 50.74,
+  "fourth_boost": 55.3,
+  "uniform": 58.68
+ }
+}

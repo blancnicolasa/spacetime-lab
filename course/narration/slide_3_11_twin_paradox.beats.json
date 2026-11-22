@@ -1,0 +1,22 @@
+{
+ "take": "take_1",
+ "audio_seconds": 232.256,
+ "beats": {
+  "a": 32.26,
+  "b": 36.72,
+  "c": 44.88,
+  "reunion": 52.58,
+  "triangle": 55.88,
+  "metric": 67.8,
+  "metric_b": 77.78,
+  "inequality": 84.88,
+  "ride": 93.56,
+  "turn": 122.94,
+  "back": 144.88,
+  "purple_now": 157.6,
+  "path": 176.8,
+  "home": 183.3,
+  "stretches": 189.18,
+  "lesson": 194.5
+ }
+}

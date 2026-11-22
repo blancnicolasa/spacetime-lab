@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+
+# Packaging
+build/
+dist/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+
+# Generated animations, frames and videos, and the assembled video with its
+# chapters and references (course/scripts/assemble.py, generate_references.py)
+artifacts/
+
+# Local media output
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.gif
+
+# Reference frames for the frame tests are tracked; failure output is not
+!course/tests/references/**/*.png
+# and so are the README's pictures
+!docs/*.png
+!docs/*.gif
+tests/output/
+
+# Formula pictures, generated from formulas.txt by course/scripts/generate_formulas.py
+picture-gen/
+
+# Label images, typeset from text with $...$ by spacetime_lab.latex_text
+text-gen/
+
+# Narration takes and their transcripts and timings (see spacetime_lab.narration):
+# the recorded voice stays private
+audio/
+
+# Reading copies of the narration, with stress marks, written by course/scripts/reading_copy.py
+reading/

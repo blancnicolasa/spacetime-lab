@@ -1,0 +1,21 @@
+{
+ "take": "take_1",
+ "audio_seconds": 182.8266875,
+ "beats": {
+  "observer": 10.98,
+  "a_metric": 14.48,
+  "a_vectors": 15.36,
+  "event_b": 19.82,
+  "event_c": 28.16,
+  "upright": 37.46,
+  "space_at_b": 74.6,
+  "time_at_c": 82.5,
+  "event_d": 94.0,
+  "tilt": 112.7,
+  "align": 131.34,
+  "repeat": 147.2,
+  "worldline": 152.38,
+  "falls": 164.58,
+  "transport": 171.16
+ }
+}

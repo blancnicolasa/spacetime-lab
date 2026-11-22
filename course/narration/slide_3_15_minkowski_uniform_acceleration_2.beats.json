@@ -1,0 +1,11 @@
+{
+ "take": "take_1",
+ "audio_seconds": 98.816,
+ "beats": {
+  "half_steps": 30.58,
+  "quarter_steps": 39.7,
+  "eighth_steps": 52.06,
+  "exact": 57.14,
+  "never": 73.26
+ }
+}

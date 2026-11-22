@@ -1,0 +1,738 @@
+{
+ "take": "take_1",
+ "model": "small",
+ "language": "en",
+ "source": "Whisper's times, the script's words",
+ "words": [
+  {
+   "text": "Discover",
+   "start": 1.54,
+   "end": 2.26
+  },
+  {
+   "text": "Spacetime",
+   "start": 2.26,
+   "end": 3.0
+  },
+  {
+   "text": "in",
+   "start": 3.0,
+   "end": 3.4
+  },
+  {
+   "text": "one",
+   "start": 3.4,
+   "end": 3.62
+  },
+  {
+   "text": "plus",
+   "start": 3.62,
+   "end": 3.82
+  },
+  {
+   "text": "one",
+   "start": 3.82,
+   "end": 4.08
+  },
+  {
+   "text": "dimensions:",
+   "start": 4.08,
+   "end": 4.6
+  },
+  {
+   "text": "one",
+   "start": 5.06,
+   "end": 5.56
+  },
+  {
+   "text": "dimension",
+   "start": 5.56,
+   "end": 5.92
+  },
+  {
+   "text": "of",
+   "start": 5.92,
+   "end": 6.16
+  },
+  {
+   "text": "space,",
+   "start": 6.16,
+   "end": 6.46
+  },
+  {
+   "text": "and",
+   "start": 7.12,
+   "end": 7.18
+  },
+  {
+   "text": "one",
+   "start": 7.18,
+   "end": 7.3
+  },
+  {
+   "text": "of",
+   "start": 7.3,
+   "end": 7.48
+  },
+  {
+   "text": "time.",
+   "start": 7.48,
+   "end": 7.8
+  },
+  {
+   "text": "Accurate,",
+   "start": 8.78,
+   "end": 9.22
+  },
+  {
+   "text": "animated",
+   "start": 9.22,
+   "end": 9.82
+  },
+  {
+   "text": "diagrams",
+   "start": 9.82,
+   "end": 10.66
+  },
+  {
+   "text": "reveal",
+   "start": 10.66,
+   "end": 11.14
+  },
+  {
+   "text": "its",
+   "start": 11.14,
+   "end": 11.38
+  },
+  {
+   "text": "profound",
+   "start": 11.38,
+   "end": 11.86
+  },
+  {
+   "text": "concepts.",
+   "start": 11.86,
+   "end": 12.54
+  },
+  {
+   "text": "This",
+   "start": 14.58,
+   "end": 14.84
+  },
+  {
+   "text": "series",
+   "start": 14.84,
+   "end": 15.32
+  },
+  {
+   "text": "presumes",
+   "start": 15.32,
+   "end": 16.34
+  },
+  {
+   "text": "no",
+   "start": 16.34,
+   "end": 16.98
+  },
+  {
+   "text": "more",
+   "start": 16.98,
+   "end": 17.28
+  },
+  {
+   "text": "than",
+   "start": 17.28,
+   "end": 17.54
+  },
+  {
+   "text": "an",
+   "start": 17.54,
+   "end": 17.64
+  },
+  {
+   "text": "education",
+   "start": 17.64,
+   "end": 17.96
+  },
+  {
+   "text": "level",
+   "start": 17.96,
+   "end": 18.38
+  },
+  {
+   "text": "of",
+   "start": 18.38,
+   "end": 18.7
+  },
+  {
+   "text": "a",
+   "start": 18.7,
+   "end": 18.82
+  },
+  {
+   "text": "university",
+   "start": 18.82,
+   "end": 19.42
+  },
+  {
+   "text": "matriculation",
+   "start": 19.42,
+   "end": 20.42
+  },
+  {
+   "text": "examination.",
+   "start": 20.42,
+   "end": 21.22
+  },
+  {
+   "text": "The",
+   "start": 22.44,
+   "end": 22.66
+  },
+  {
+   "text": "focus",
+   "start": 22.66,
+   "end": 22.96
+  },
+  {
+   "text": "is",
+   "start": 22.96,
+   "end": 23.22
+  },
+  {
+   "text": "on",
+   "start": 23.22,
+   "end": 23.42
+  },
+  {
+   "text": "seeing",
+   "start": 23.42,
+   "end": 23.64
+  },
+  {
+   "text": "the",
+   "start": 23.64,
+   "end": 23.84
+  },
+  {
+   "text": "concepts",
+   "start": 23.84,
+   "end": 24.24
+  },
+  {
+   "text": "accurately,",
+   "start": 24.24,
+   "end": 24.86
+  },
+  {
+   "text": "and",
+   "start": 24.86,
+   "end": 25.7
+  },
+  {
+   "text": "on",
+   "start": 25.7,
+   "end": 25.82
+  },
+  {
+   "text": "the",
+   "start": 25.82,
+   "end": 25.94
+  },
+  {
+   "text": "physics,",
+   "start": 25.94,
+   "end": 26.32
+  },
+  {
+   "text": "not",
+   "start": 26.94,
+   "end": 27.28
+  },
+  {
+   "text": "on",
+   "start": 27.28,
+   "end": 27.44
+  },
+  {
+   "text": "the",
+   "start": 27.44,
+   "end": 27.56
+  },
+  {
+   "text": "algebra.",
+   "start": 27.56,
+   "end": 27.92
+  },
+  {
+   "text": "The",
+   "start": 27.92,
+   "end": 29.04
+  },
+  {
+   "text": "math",
+   "start": 29.04,
+   "end": 29.26
+  },
+  {
+   "text": "is",
+   "start": 29.26,
+   "end": 29.48
+  },
+  {
+   "text": "there,",
+   "start": 29.48,
+   "end": 29.7
+  },
+  {
+   "text": "as",
+   "start": 29.7,
+   "end": 30.6
+  },
+  {
+   "text": "geometry.",
+   "start": 30.6,
+   "end": 31.0
+  },
+  {
+   "text": "And",
+   "start": 32.12,
+   "end": 32.44
+  },
+  {
+   "text": "we",
+   "start": 32.44,
+   "end": 32.58
+  },
+  {
+   "text": "build",
+   "start": 32.58,
+   "end": 32.76
+  },
+  {
+   "text": "spacetime",
+   "start": 32.76,
+   "end": 33.28
+  },
+  {
+   "text": "first",
+   "start": 33.28,
+   "end": 33.56
+  },
+  {
+   "text": "on",
+   "start": 33.56,
+   "end": 33.8
+  },
+  {
+   "text": "Newton's",
+   "start": 33.8,
+   "end": 34.3
+  },
+  {
+   "text": "physics,",
+   "start": 34.3,
+   "end": 34.68
+  },
+  {
+   "text": "where",
+   "start": 35.02,
+   "end": 35.56
+  },
+  {
+   "text": "it",
+   "start": 35.56,
+   "end": 35.72
+  },
+  {
+   "text": "is",
+   "start": 35.72,
+   "end": 35.86
+  },
+  {
+   "text": "easier",
+   "start": 35.86,
+   "end": 36.18
+  },
+  {
+   "text": "to",
+   "start": 36.18,
+   "end": 36.34
+  },
+  {
+   "text": "see.",
+   "start": 36.34,
+   "end": 36.62
+  },
+  {
+   "text": "The",
+   "start": 37.82,
+   "end": 38.02
+  },
+  {
+   "text": "course",
+   "start": 38.02,
+   "end": 38.26
+  },
+  {
+   "text": "has",
+   "start": 38.26,
+   "end": 38.52
+  },
+  {
+   "text": "four",
+   "start": 38.52,
+   "end": 38.84
+  },
+  {
+   "text": "chapters.",
+   "start": 38.84,
+   "end": 39.38
+  },
+  {
+   "text": "We",
+   "start": 40.84,
+   "end": 41.04
+  },
+  {
+   "text": "start",
+   "start": 41.04,
+   "end": 41.28
+  },
+  {
+   "text": "with",
+   "start": 41.28,
+   "end": 41.56
+  },
+  {
+   "text": "an",
+   "start": 41.56,
+   "end": 41.7
+  },
+  {
+   "text": "introduction:",
+   "start": 41.7,
+   "end": 42.22
+  },
+  {
+   "text": "velocity,",
+   "start": 43.06,
+   "end": 43.46
+  },
+  {
+   "text": "on",
+   "start": 43.46,
+   "end": 44.08
+  },
+  {
+   "text": "the",
+   "start": 44.08,
+   "end": 44.22
+  },
+  {
+   "text": "diagrams",
+   "start": 44.22,
+   "end": 44.62
+  },
+  {
+   "text": "we",
+   "start": 44.62,
+   "end": 44.98
+  },
+  {
+   "text": "know",
+   "start": 44.98,
+   "end": 45.1
+  },
+  {
+   "text": "from",
+   "start": 45.1,
+   "end": 45.28
+  },
+  {
+   "text": "school.",
+   "start": 45.28,
+   "end": 45.68
+  },
+  {
+   "text": "Then",
+   "start": 46.46,
+   "end": 46.86
+  },
+  {
+   "text": "Galilean",
+   "start": 46.86,
+   "end": 47.88
+  },
+  {
+   "text": "spacetime:",
+   "start": 47.88,
+   "end": 48.52
+  },
+  {
+   "text": "Newton's",
+   "start": 49.26,
+   "end": 49.9
+  },
+  {
+   "text": "space",
+   "start": 49.9,
+   "end": 50.08
+  },
+  {
+   "text": "and",
+   "start": 50.08,
+   "end": 50.36
+  },
+  {
+   "text": "time,",
+   "start": 50.36,
+   "end": 50.78
+  },
+  {
+   "text": "studied",
+   "start": 50.78,
+   "end": 51.48
+  },
+  {
+   "text": "with",
+   "start": 51.48,
+   "end": 51.74
+  },
+  {
+   "text": "the",
+   "start": 51.74,
+   "end": 51.84
+  },
+  {
+   "text": "tools",
+   "start": 51.84,
+   "end": 52.08
+  },
+  {
+   "text": "of",
+   "start": 52.08,
+   "end": 52.28
+  },
+  {
+   "text": "relativity.",
+   "start": 52.28,
+   "end": 52.86
+  },
+  {
+   "text": "Then",
+   "start": 54.28,
+   "end": 55.04
+  },
+  {
+   "text": "Minkowski",
+   "start": 55.04,
+   "end": 55.8
+  },
+  {
+   "text": "spacetime:",
+   "start": 55.8,
+   "end": 56.48
+  },
+  {
+   "text": "discover",
+   "start": 57.18,
+   "end": 57.7
+  },
+  {
+   "text": "special",
+   "start": 57.7,
+   "end": 58.14
+  },
+  {
+   "text": "relativity,",
+   "start": 58.14,
+   "end": 58.68
+  },
+  {
+   "text": "and",
+   "start": 58.68,
+   "end": 59.76
+  },
+  {
+   "text": "why",
+   "start": 59.76,
+   "end": 59.98
+  },
+  {
+   "text": "the",
+   "start": 59.98,
+   "end": 60.16
+  },
+  {
+   "text": "twin",
+   "start": 60.16,
+   "end": 60.36
+  },
+  {
+   "text": "who",
+   "start": 60.36,
+   "end": 60.52
+  },
+  {
+   "text": "accelerates",
+   "start": 60.52,
+   "end": 61.34
+  },
+  {
+   "text": "comes",
+   "start": 61.34,
+   "end": 61.84
+  },
+  {
+   "text": "back",
+   "start": 61.84,
+   "end": 62.14
+  },
+  {
+   "text": "younger.",
+   "start": 62.14,
+   "end": 62.46
+  },
+  {
+   "text": "And",
+   "start": 63.76,
+   "end": 63.88
+  },
+  {
+   "text": "finally,",
+   "start": 63.88,
+   "end": 64.38
+  },
+  {
+   "text": "Schwarzschild",
+   "start": 64.38,
+   "end": 65.54
+  },
+  {
+   "text": "spacetime:",
+   "start": 65.54,
+   "end": 66.26
+  },
+  {
+   "text": "Einstein's",
+   "start": 67.18,
+   "end": 67.82
+  },
+  {
+   "text": "gravity,",
+   "start": 67.82,
+   "end": 68.12
+  },
+  {
+   "text": "and",
+   "start": 69.06,
+   "end": 69.14
+  },
+  {
+   "text": "why",
+   "start": 69.14,
+   "end": 69.32
+  },
+  {
+   "text": "Newton,",
+   "start": 69.32,
+   "end": 69.68
+  },
+  {
+   "text": "sitting",
+   "start": 69.68,
+   "end": 70.14
+  },
+  {
+   "text": "under",
+   "start": 70.14,
+   "end": 70.5
+  },
+  {
+   "text": "his",
+   "start": 70.5,
+   "end": 70.74
+  },
+  {
+   "text": "tree,",
+   "start": 70.74,
+   "end": 71.1
+  },
+  {
+   "text": "was",
+   "start": 71.1,
+   "end": 71.82
+  },
+  {
+   "text": "accelerating",
+   "start": 71.82,
+   "end": 72.42
+  },
+  {
+   "text": "in",
+   "start": 72.42,
+   "end": 72.94
+  },
+  {
+   "text": "spacetime,",
+   "start": 72.94,
+   "end": 73.6
+  },
+  {
+   "text": "and",
+   "start": 73.6,
+   "end": 74.34
+  },
+  {
+   "text": "the",
+   "start": 74.34,
+   "end": 74.48
+  },
+  {
+   "text": "falling",
+   "start": 74.48,
+   "end": 74.8
+  },
+  {
+   "text": "apple",
+   "start": 74.8,
+   "end": 75.18
+  },
+  {
+   "text": "was",
+   "start": 75.18,
+   "end": 75.48
+  },
+  {
+   "text": "not.",
+   "start": 75.48,
+   "end": 75.68
+  },
+  {
+   "text": "Let's",
+   "start": 76.54,
+   "end": 77.3
+  },
+  {
+   "text": "start",
+   "start": 77.3,
+   "end": 77.48
+  },
+  {
+   "text": "with",
+   "start": 77.48,
+   "end": 77.7
+  },
+  {
+   "text": "the",
+   "start": 77.7,
+   "end": 77.8
+  },
+  {
+   "text": "introduction.",
+   "start": 77.8,
+   "end": 78.18
+  }
+ ]
+}

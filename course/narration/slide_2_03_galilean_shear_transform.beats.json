@@ -1,0 +1,19 @@
+{
+ "take": "take_1",
+ "audio_seconds": 146.816,
+ "beats": {
+  "matrix": 12.3,
+  "rows": 23.72,
+  "angle": 39.78,
+  "shear_matrix": 57.84,
+  "shear": 65.7,
+  "time": 81.3,
+  "landed": 85.94,
+  "grid_point": 93.5,
+  "b_grid": 98.88,
+  "counter": 101.94,
+  "sees": 112.6,
+  "lines": 119.74,
+  "conclusion": 130.68
+ }
+}

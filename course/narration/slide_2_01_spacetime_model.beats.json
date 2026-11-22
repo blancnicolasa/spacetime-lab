@@ -1,0 +1,18 @@
+{
+ "take": "take_1",
+ "audio_seconds": 165.312,
+ "beats": {
+  "convention": 8.54,
+  "worldline": 39.22,
+  "stationary": 53.0,
+  "grid_pulse": 67.88,
+  "axis_pulse": 72.5,
+  "inertial": 82.8,
+  "faster": 96.46,
+  "limit": 104.52,
+  "pan": 116.0,
+  "pan_back": 139.06,
+  "simultaneity": 144.98,
+  "flat_line": 151.22
+ }
+}

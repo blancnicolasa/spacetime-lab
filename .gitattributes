@@ -1,0 +1,5 @@
+# Store text files with LF line endings; check them out as each system prefers.
+* text=auto
+*.png binary
+*.gif binary
+*.ttf binary
