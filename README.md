@@ -1,5 +1,7 @@
 # Spacetime Lab
 
+[![DOI](https://zenodo.org/badge/1467948368.svg)](https://doi.org/10.5281/zenodo.24449073)
+
 ![Discover Spacetime in 1+1 Dimensions](docs/cover.png)
 
 > *Ce que l'on conçoit bien s'énonce clairement,*<br>
@@ -273,7 +275,10 @@ XeLaTeX. Both are cached in `picture-gen/` and `text-gen/` for later runs.
 - **The course content** (its slides, texts, narration scripts and
   pictures) is licensed CC BY 4.0: see [course/LICENSE](course/LICENSE).
 
-To cite the library or the course, use [CITATION.cff](CITATION.cff).
+To cite the library or the course, use its DOI,
+[10.5281/zenodo.24449073](https://doi.org/10.5281/zenodo.24449073), which always points to the latest
+version, or [CITATION.cff](CITATION.cff). Each release has its own DOI on
+[Zenodo](https://doi.org/10.5281/zenodo.24449073) too.
 
 ---
 

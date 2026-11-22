@@ -6,6 +6,14 @@ authors:
   - family-names: Blanc
     given-names: Nicolas A.
 version: 0.1.0
+doi: 10.5281/zenodo.24449073
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24449073
+    description: "All versions; resolves to the latest"
+  - type: doi
+    value: 10.5281/zenodo.24449074
+    description: "Version 0.1.0"
 date-released: 2026-11-15
 license: MIT
 repository-code: "https://github.com/blancnicolasa/spacetime-lab"
