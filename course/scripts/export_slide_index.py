@@ -150,6 +150,9 @@ pulse, points to the picture before it.
   number and title, time in the video, and the DOI
   [{DOI}](https://doi.org/{DOI}).
 
+To accompany a student watching the video, slide by slide, see
+[Studying with an AI companion](../STUDY.md).
+
 The course content is licensed [CC BY 4.0]({LICENSE_URL}): share and adapt
 it, with credit to "{COURSE_TITLE}, by {AUTHOR}", and say what you changed.
 The code that draws it is MIT licensed: see the

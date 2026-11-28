@@ -32,6 +32,9 @@ pulse, points to the picture before it.
   number and title, time in the video, and the DOI
   [10.5281/zenodo.24449073](https://doi.org/10.5281/zenodo.24449073).
 
+To accompany a student watching the video, slide by slide, see
+[Studying with an AI companion](../STUDY.md).
+
 The course content is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt
 it, with credit to "Discover Spacetime in 1+1 Dimensions, by Nicolas A. Blanc", and say what you changed.
 The code that draws it is MIT licensed: see the

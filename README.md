@@ -25,7 +25,9 @@ Schwarzschild spacetime. All its
 slides, animations and scripts are in [`course/`](course/), and
 [`course/slides/`](course/slides/README.md) opens the video up slide by
 slide, beat by beat: the words spoken, a link to that moment of the video
-and a picture of the slide, ready to teach from and cite.
+and a picture of the slide, ready to teach from and cite. To watch it with
+an AI assistant as a study companion, see
+[`course/STUDY.md`](course/STUDY.md).
 
 <p align="center"><img src="docs/boosted_observer.gif" alt="An observer boosted back and forth inside the Minkowski metric" width="400"></p>
 

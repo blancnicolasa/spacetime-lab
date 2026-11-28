@@ -10,6 +10,7 @@ To explain relativity with the course: find the slide in the slide index, show t
 
 ## Teaching with the course
 
+- [Studying with an AI companion](course/STUDY.md): how a student watches the video with an AI assistant, and how the assistant finds the beat the student is at, explains it with what the student has seen so far, checks understanding and cites the course
 - [Slide index](course/slides/README.md): every slide of the video, with its time in the video, and how to teach from it and cite it
 - [index.json](course/slides/index.json): the same as data: each slide's summary, key points and references, and each beat's video time, words spoken and picture address
 - [A slide's page, e.g. 3.11 The twin paradox](course/slides/slide_3_11_twin_paradox.md): what the slide teaches, its key points, then beat by beat: the video link, the words, and the slide's picture at the beat's end, from course/slides/<slide>/<nn>_<beat>.png
