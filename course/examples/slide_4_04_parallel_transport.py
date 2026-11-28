@@ -130,7 +130,7 @@ REFERENCES = [
 #   [Step by step], the time basis vectors trace a worldline
 #   that bends toward the horizon.
 #   With smaller steps, the construction becomes exact.
-#   The observer falls, and no force pulls it: this is gravity.
+#   [The observer falls], and no force pulls it: this is gravity.
 #   .
 #   [Carrying the basis vectors] without turning them
 #   is called parallel transport.

@@ -1,0 +1,19 @@
+{
+ "opening": "00_opening.png",
+ "galileo": "01_galileo.png",
+ "newton": "02_newton.png",
+ "left": "03_left.png",
+ "a_rest": "03_left.png",
+ "right": "05_right.png",
+ "b_rest": "05_right.png",
+ "same_event": "07_same_event.png",
+ "coordinates": "08_coordinates.png",
+ "time": "09_time.png",
+ "shift": "10_shift.png",
+ "x_value": "11_x_value.png",
+ "t_value": "12_t_value.png",
+ "v_value": "13_v_value.png",
+ "result": "14_result.png",
+ "general": "15_general.png",
+ "powerful": "16_powerful.png"
+}

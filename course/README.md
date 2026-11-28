@@ -71,6 +71,13 @@ Each slide script is self-contained:
   with its start and end in seconds (`<slide>.words.json`).
 - **`REFERENCES`** lists the works the slide cites in its footer.
 
+[`slides/`](slides/README.md) gathers all of this into one page per slide,
+for teaching from the course and citing it: what the slide teaches, its key
+points, its references, and its narration beat by beat, each beat with a
+link to its moment in the video and a picture of the slide at its end.
+`scripts/export_slide_pictures.py` and `scripts/export_slide_index.py`
+generate it.
+
 The package [`discover_spacetime`](src/discover_spacetime/) holds what the
 slides share: the slide layout with its chapter band and panels
 (`slides.py`), the citations (`references.py`), the interlude cards

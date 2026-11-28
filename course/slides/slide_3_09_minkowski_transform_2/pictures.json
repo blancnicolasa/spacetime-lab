@@ -1,0 +1,10 @@
+{
+ "observers": "01_observers.png",
+ "first_reading": "02_first_reading.png",
+ "grid": "03_grid.png",
+ "boost": "04_boost.png",
+ "second_reading": "05_second_reading.png",
+ "both_right": "06_both_right.png",
+ "length": "07_length.png",
+ "reunion": "08_reunion.png"
+}

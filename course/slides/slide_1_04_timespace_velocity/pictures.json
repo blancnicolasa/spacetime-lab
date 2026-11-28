@@ -1,0 +1,13 @@
+{
+ "opening": "00_opening.png",
+ "vector": "01_vector.png",
+ "tangent": "02_tangent.png",
+ "sweep": "03_sweep.png",
+ "rest": "04_rest.png",
+ "flow": "05_flow.png",
+ "units": "06_units.png",
+ "speed": "07_speed.png",
+ "closing": "08_closing.png",
+ "surprise": "09_surprise.png",
+ "answer": "10_answer.png"
+}

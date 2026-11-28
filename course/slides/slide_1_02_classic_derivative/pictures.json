@@ -1,0 +1,10 @@
+{
+ "opening": "00_opening.png",
+ "legs": "01_legs.png",
+ "secant": "02_secant.png",
+ "sign": "03_sign.png",
+ "shrink": "04_shrink.png",
+ "tangent": "05_tangent.png",
+ "steep": "06_steep.png",
+ "flat": "07_flat.png"
+}

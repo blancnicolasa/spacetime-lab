@@ -22,7 +22,10 @@ This repository also holds a complete course built with the library:
 It is an 84-minute narrated video, [on YouTube](https://www.youtube.com/watch?v=_al6HVy9toc), in four chapters: an introduction on
 timespace diagrams, Galilean spacetime, Minkowski spacetime and
 Schwarzschild spacetime. All its
-slides, animations and scripts are in [`course/`](course/).
+slides, animations and scripts are in [`course/`](course/), and
+[`course/slides/`](course/slides/README.md) opens the video up slide by
+slide, beat by beat: the words spoken, a link to that moment of the video
+and a picture of the slide, ready to teach from and cite.
 
 <p align="center"><img src="docs/boosted_observer.gif" alt="An observer boosted back and forth inside the Minkowski metric" width="400"></p>
 
@@ -51,7 +54,8 @@ spacetime-lab/
     ├── src/discover_spacetime/   the course's slide layout, citations, interlude cards and narration helpers
     ├── examples/           every slide and animation of the video
     ├── scripts/            narration, music, formulas, cover, assembly
-    ├── narration/          each slide's cue times and word-by-word transcript, from the recordings
+    ├── narration/          each slide's cue times and word-by-word transcript, from the recordings, and its place in the video
+    ├── slides/             a page per slide, beat by beat: words, video time and picture, for teaching and citing
     ├── tests/              frame tests, with their reference images
     └── formulas.txt        the slides' formulas, in LaTeX
 ```
@@ -214,7 +218,9 @@ finished video:
 | `reading_copy.py <slide> \| --all [--check]` | Writes a reading copy of a slide's narration, with each word's stressed syllable marked, to `reading/<slide>.md`. It uses the CMU pronouncing dictionary (`cmudict`). |
 | `generate_references.py` | Collects the slides' footer citations into the references section of the video description. |
 | `export_narration.py [--check]` | Publishes each slide's final take into `narration/`: its cue times, and its Whisper transcript with the script's words in place of Whisper's mishearings. |
-| `assemble.py --fps 30 [--resume]` | Renders every slide with its latest take or music, joins them into `artifacts/final/discover_spacetime.mp4`, and writes the YouTube chapters. |
+| `assemble.py --fps 30 [--resume]` | Renders every slide with its latest take or music, joins them into `artifacts/final/discover_spacetime.mp4`, and writes the YouTube chapters and each slide's place in the video, `narration/video.json`. |
+| `export_slide_pictures.py [slides]` | Renders, for each beat of each slide, the slide as it stands at the beat's end, timed as in the video, into `slides/<slide>/`. |
+| `export_slide_index.py` | Writes the slide index, `slides/`: a page per slide with its key points, references and narration beat by beat, each beat with its video link and picture, the list of slides, and `index.json`. |
 
 The voice recordings are not in the repository, so `narrate.py`,
 `add_music.py` and `assemble.py` need your own recordings in `course/audio/`.

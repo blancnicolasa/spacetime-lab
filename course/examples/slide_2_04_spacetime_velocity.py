@@ -154,7 +154,7 @@ POINTS = [
 #   and the length of sigma is one kilometer.
 #   .
 #   They are the [basis vectors] of B:
-#   together, they form its inertial frame of reference.
+#   [together, they form] its inertial frame of reference.
 #   They span its grid, the square one.
 #   .
 #   They give [proper time],

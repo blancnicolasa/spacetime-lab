@@ -1,0 +1,18 @@
+{
+ "opening": "00_opening.png",
+ "triangle": "01_triangle.png",
+ "sum": "01_triangle.png",
+ "one_chord": "03_one_chord.png",
+ "inset": "04_inset.png",
+ "two_chords": "05_two_chords.png",
+ "look": "06_look.png",
+ "curve_end": "07_curve_end.png",
+ "four_chords": "08_four_chords.png",
+ "step_down": "09_step_down.png",
+ "eight_chords": "10_eight_chords.png",
+ "integral": "11_integral.png",
+ "worldline_pass": "12_worldline_pass.png",
+ "turn": "13_turn.png",
+ "back": "14_back.png",
+ "lesson": "15_lesson.png"
+}

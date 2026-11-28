@@ -1,0 +1,9 @@
+{
+ "opening": "00_opening.png",
+ "double_shear": "01_double_shear.png",
+ "grid": "02_grid.png",
+ "counter": "03_counter.png",
+ "not_expected": "04_not_expected.png",
+ "scaling": "05_scaling.png",
+ "second_problem": "06_second_problem.png"
+}

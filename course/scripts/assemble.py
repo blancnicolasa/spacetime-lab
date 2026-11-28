@@ -22,7 +22,9 @@ and they are joined into ``<root>/discover_spacetime.mp4``. Last, the
 YouTube chapters, one per course chapter and one per interlude, which
 starts the part it announces, titled by its "Next" line, are printed and
 written to ``<root>/youtube_chapters.txt``, ready for the video's
-description.
+description. The slides' places in the video, where each starts and how
+long it lasts, are written to ``narration/video.json``, published with the
+course (see ``discover_spacetime.slide_index``).
 """
 
 from __future__ import annotations
@@ -47,6 +49,7 @@ sys.path.insert(0, str(EXAMPLES_DIR))
 
 from spacetime_lab.animation import ARTIFACTS_ROOT_ENV  # noqa: E402
 from spacetime_lab.artifacts import resolve_artifact_dir  # noqa: E402
+from discover_spacetime.slide_index import write_timeline  # noqa: E402
 from discover_spacetime.slides import CHAPTERS  # noqa: E402
 
 SLIDE_PATTERN = re.compile(r"^slide_(\d)_(\d{2})(b?)_\w+$")
@@ -209,12 +212,14 @@ def main() -> None:
     output = PROJECT_ROOT / args.root / OUTPUT_NAME
     join(pieces, output)
 
-    chapters, elapsed = [], 0.0
+    chapters, elapsed, lengths = [], 0.0, {}
     for index, (slide, piece) in enumerate(zip(order, pieces)):
         title = chapter_title(order, index)
         if title is not None:
             chapters.append((elapsed, title))
-        elapsed += seconds_of(piece)
+        lengths[slide] = seconds_of(piece)
+        elapsed += lengths[slide]
+    print(f"Slides' places in the video: {write_timeline(lengths)}")
     for (start, title), (end, _) in zip(chapters, chapters[1:] + [(elapsed, "")]):
         if end - start < MIN_CHAPTER_SECONDS:
             print(f"Warning: the chapter {title!r} lasts {end - start:.1f} s, shorter than YouTube's {MIN_CHAPTER_SECONDS:g} s.")

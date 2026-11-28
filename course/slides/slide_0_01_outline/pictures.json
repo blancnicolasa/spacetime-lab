@@ -1,0 +1,9 @@
+{
+ "opening": "00_opening.png",
+ "quote": "01_quote.png",
+ "introduction": "02_introduction.png",
+ "galilean": "03_galilean.png",
+ "minkowski": "04_minkowski.png",
+ "schwarzschild": "05_schwarzschild.png",
+ "start": "06_start.png"
+}

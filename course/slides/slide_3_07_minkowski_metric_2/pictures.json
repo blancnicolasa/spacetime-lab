@@ -1,0 +1,10 @@
+{
+ "opening": "00_opening.png",
+ "metric": "01_metric.png",
+ "first_segment": "02_first_segment.png",
+ "second_segment": "03_second_segment.png",
+ "third_segment": "04_third_segment.png",
+ "last_segment": "05_last_segment.png",
+ "ending": "06_ending.png",
+ "labels": "07_labels.png"
+}

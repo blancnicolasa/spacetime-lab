@@ -1,0 +1,18 @@
+{
+ "opening": "00_opening.png",
+ "observer": "01_observer.png",
+ "a_metric": "02_a_metric.png",
+ "a_vectors": "03_a_vectors.png",
+ "event_b": "04_event_b.png",
+ "event_c": "05_event_c.png",
+ "upright": "06_upright.png",
+ "space_at_b": "07_space_at_b.png",
+ "time_at_c": "08_time_at_c.png",
+ "event_d": "09_event_d.png",
+ "tilt": "10_tilt.png",
+ "align": "11_align.png",
+ "repeat": "12_repeat.png",
+ "worldline": "13_worldline.png",
+ "falls": "14_falls.png",
+ "transport": "15_transport.png"
+}

@@ -4,7 +4,15 @@
 
 The library draws observers with their grids, axes, light cones and basis vectors; worldlines and labels; and the metric's hyperbolas. It moves them with Galilean shears, Lorentz boosts (hyperbolic rotations) and a 1+1D Schwarzschild metric. Frames are drawn with Dear PyGui and streamed into ffmpeg. Animations are timed with keyframes, and can be timed from a recorded voice, transcribed by Whisper. The course explains relativity geometry-first: velocity as a direction in spacetime, a change of observer as a shear or a boost, the metric as the device that measures time and distance for every observer, and gravity as free fall in a curved metric.
 
-Key conventions: coordinates are (x, t), with c = 1; diagrams draw time up and space to the right; time is blue, space red; a rapidity eta boosts an observer with set_hyperbolic_transform(eta).
+Key conventions: in the code, coordinates are (x, t), with c = 1; diagrams draw time up and space to the right; time is blue, space red; a rapidity eta boosts an observer with set_hyperbolic_transform(eta). The slides write events and vectors time first, (t, x).
+
+To explain relativity with the course: find the slide in the slide index, show the picture of the beat you explain, link the video at that beat, quote the narration as the course's words and your own explanation as yours, and cite the slide by number, title, video time and DOI 10.5281/zenodo.24449073. The course is CC BY 4.0: credit "Discover Spacetime in 1+1 Dimensions, by Nicolas A. Blanc". Do not imitate the author's voice; say so when a narration is synthesized or translated.
+
+## Teaching with the course
+
+- [Slide index](course/slides/README.md): every slide of the video, with its time in the video, and how to teach from it and cite it
+- [index.json](course/slides/index.json): the same as data: each slide's summary, key points and references, and each beat's video time, words spoken and picture address
+- [A slide's page, e.g. 3.11 The twin paradox](course/slides/slide_3_11_twin_paradox.md): what the slide teaches, its key points, then beat by beat: the video link, the words, and the slide's picture at the beat's end, from course/slides/<slide>/<nn>_<beat>.png
 
 ## Docs
 
@@ -27,7 +35,7 @@ Key conventions: coordinates are (x, t), with c = 1; diagrams draw time up and s
 
 - [boosted_observer.py](examples/boosted_observer.py): a minimal animation, an observer boosted inside the Minkowski metric
 - [course/examples/](course/examples/): every slide and animation of the course; each docstring explains the physics it shows, and each slide holds its narration script
-- [course/narration/](course/narration/): for each slide, every spoken word of the video with its time in seconds (`<slide>.words.json`), and when each animation beat starts (`<slide>.beats.json`)
+- [course/narration/](course/narration/): for each slide, every spoken word of the video with its time in seconds (`<slide>.words.json`), and when each animation beat starts (`<slide>.beats.json`); `video.json` gives where each slide starts in the video
 
 ## Optional
 

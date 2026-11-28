@@ -1,0 +1,8 @@
+{
+ "opening": "00_opening.png",
+ "half_steps": "01_half_steps.png",
+ "quarter_steps": "02_quarter_steps.png",
+ "eighth_steps": "03_eighth_steps.png",
+ "exact": "04_exact.png",
+ "never": "05_never.png"
+}

@@ -1,0 +1,14 @@
+{
+ "opening": "00_opening.png",
+ "units": "01_units.png",
+ "depends": "02_depends.png",
+ "grid": "03_grid.png",
+ "careful": "04_careful.png",
+ "horizon": "05_horizon.png",
+ "metric": "06_metric.png",
+ "in_time": "07_in_time.png",
+ "toward": "08_toward.png",
+ "back": "09_back.png",
+ "straight": "10_straight.png",
+ "vertical": "11_vertical.png"
+}

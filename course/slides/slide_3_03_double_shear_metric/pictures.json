@@ -1,0 +1,21 @@
+{
+ "opening": "00_opening.png",
+ "time_heading": "01_time_heading.png",
+ "time_equation": "02_time_equation.png",
+ "time_solution": "03_time_solution.png",
+ "time_square": "04_time_square.png",
+ "time_curves": "05_time_curves.png",
+ "space_heading": "06_space_heading.png",
+ "space_equation": "07_space_equation.png",
+ "space_solution": "08_space_solution.png",
+ "space_square": "09_space_square.png",
+ "space_curves": "10_space_curves.png",
+ "summary": "11_summary.png",
+ "b": "12_b.png",
+ "shear": "13_shear.png",
+ "short": "14_short.png",
+ "not_reversible": "15_not_reversible.png",
+ "almost": "16_almost.png",
+ "one_factor": "17_one_factor.png",
+ "lorentz": "18_lorentz.png"
+}

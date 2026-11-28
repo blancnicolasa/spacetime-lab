@@ -1,0 +1,19 @@
+{
+ "opening": "00_opening.png",
+ "b": "01_b.png",
+ "accelerated": "02_accelerated.png",
+ "tangent": "03_tangent.png",
+ "swings": "04_swings.png",
+ "slide": "05_slide.png",
+ "faster": "06_faster.png",
+ "clean": "07_clean.png",
+ "spatial": "08_spatial.png",
+ "spatial_swings": "09_spatial_swings.png",
+ "temporal": "10_temporal.png",
+ "temporal_swings": "11_temporal_swings.png",
+ "ending": "12_ending.png",
+ "agree": "13_agree.png",
+ "next": "14_next.png",
+ "history": "15_history.png",
+ "around": "16_around.png"
+}

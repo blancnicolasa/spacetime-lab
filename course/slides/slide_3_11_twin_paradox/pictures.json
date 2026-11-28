@@ -1,0 +1,19 @@
+{
+ "opening": "00_opening.png",
+ "a": "01_a.png",
+ "b": "02_b.png",
+ "c": "03_c.png",
+ "reunion": "04_reunion.png",
+ "triangle": "05_triangle.png",
+ "metric": "06_metric.png",
+ "metric_b": "07_metric_b.png",
+ "inequality": "08_inequality.png",
+ "ride": "09_ride.png",
+ "turn": "10_turn.png",
+ "back": "11_back.png",
+ "purple_now": "12_purple_now.png",
+ "path": "13_path.png",
+ "home": "13_path.png",
+ "stretches": "13_path.png",
+ "lesson": "16_lesson.png"
+}

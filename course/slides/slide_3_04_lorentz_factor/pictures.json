@@ -1,0 +1,15 @@
+{
+ "opening": "00_opening.png",
+ "search": "01_search.png",
+ "name": "02_name.png",
+ "double_shear": "03_double_shear.png",
+ "rescale": "04_rescale.png",
+ "way_back": "05_way_back.png",
+ "reversible": "06_reversible.png",
+ "identity": "07_identity.png",
+ "calculation": "08_calculation.png",
+ "product": "09_product.png",
+ "symmetry": "10_symmetry.png",
+ "square": "11_square.png",
+ "factor": "12_factor.png"
+}

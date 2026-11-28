@@ -1,0 +1,20 @@
+{
+ "opening": "00_opening.png",
+ "time_heading": "01_time_heading.png",
+ "time_equation": "02_time_equation.png",
+ "time_solution": "03_time_solution.png",
+ "time_square": "04_time_square.png",
+ "time_curves": "05_time_curves.png",
+ "space_heading": "06_space_heading.png",
+ "space_equation": "07_space_equation.png",
+ "space_solution": "08_space_solution.png",
+ "space_square": "09_space_square.png",
+ "space_curves": "10_space_curves.png",
+ "summary": "11_summary.png",
+ "cone": "12_cone.png",
+ "swing": "13_swing.png",
+ "formula": "14_formula.png",
+ "variable": "15_variable.png",
+ "positive": "16_positive.png",
+ "negative": "17_negative.png"
+}

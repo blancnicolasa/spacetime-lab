@@ -1,0 +1,21 @@
+{
+ "opening": "00_opening.png",
+ "names": "01_names.png",
+ "shear": "02_shear.png",
+ "event_tau": "03_event_tau.png",
+ "tau": "04_tau.png",
+ "event_sigma": "05_event_sigma.png",
+ "sigma": "06_sigma.png",
+ "norms": "07_norms.png",
+ "frame": "08_frame.png",
+ "frame_of_reference": "09_frame_of_reference.png",
+ "proper": "10_proper.png",
+ "back": "11_back.png",
+ "a_reading": "12_a_reading.png",
+ "longer": "13_longer.png",
+ "tangent": "14_tangent.png",
+ "velocity": "15_velocity.png",
+ "why": "16_why.png",
+ "all": "17_all.png",
+ "same": "18_same.png"
+}

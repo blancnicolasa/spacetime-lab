@@ -1,0 +1,22 @@
+{
+ "maxwell": "01_maxwell.png",
+ "michelson": "02_michelson.png",
+ "light_year": "03_light_year.png",
+ "ct": "04_ct.png",
+ "cone": "05_cone.png",
+ "observers": "06_observers.png",
+ "galilean": "07_galilean.png",
+ "c_view": "08_c_view.png",
+ "verdict": "09_verdict.png",
+ "physicists": "10_physicists.png",
+ "question": "11_question.png",
+ "rest": "12_rest.png",
+ "limit": "13_limit.png",
+ "tilt": "14_tilt.png",
+ "bisect": "15_bisect.png",
+ "shear": "16_shear.png",
+ "both": "17_both.png",
+ "meaning": "18_meaning.png",
+ "tilted": "19_tilted.png",
+ "ending": "20_ending.png"
+}

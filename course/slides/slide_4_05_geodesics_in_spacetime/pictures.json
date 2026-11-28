@@ -1,0 +1,15 @@
+{
+ "opening": "00_opening.png",
+ "chain": "01_chain.png",
+ "chord": "02_chord.png",
+ "catch": "03_catch.png",
+ "split": "04_split.png",
+ "kiss": "05_kiss.png",
+ "above": "06_above.png",
+ "below": "07_below.png",
+ "both": "08_both.png",
+ "meet": "09_meet.png",
+ "none": "10_none.png",
+ "proof": "11_proof.png",
+ "conclusion": "12_conclusion.png"
+}

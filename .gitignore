@@ -31,7 +31,9 @@ artifacts/
 
 # Reference frames for the frame tests are tracked; failure output is not
 !course/tests/references/**/*.png
-# and so are the README's pictures
+# and so are the slide index's pictures (course/scripts/export_slide_pictures.py)
+!course/slides/**/*.png
+# and the README's pictures
 !docs/*.png
 !docs/*.gif
 tests/output/

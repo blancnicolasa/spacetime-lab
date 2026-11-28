@@ -1,0 +1,15 @@
+{
+ "opening": "00_opening.png",
+ "convention": "01_convention.png",
+ "worldline": "02_worldline.png",
+ "stationary": "03_stationary.png",
+ "grid_pulse": "04_grid_pulse.png",
+ "axis_pulse": "05_axis_pulse.png",
+ "inertial": "06_inertial.png",
+ "faster": "07_faster.png",
+ "limit": "08_limit.png",
+ "pan": "09_pan.png",
+ "pan_back": "10_pan_back.png",
+ "simultaneity": "11_simultaneity.png",
+ "flat_line": "12_flat_line.png"
+}

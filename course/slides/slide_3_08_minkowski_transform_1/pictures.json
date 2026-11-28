@@ -1,0 +1,20 @@
+{
+ "opening": "00_opening.png",
+ "focus_intro_left": "01_focus_intro_left.png",
+ "focus_intro_right": "02_focus_intro_right.png",
+ "b": "03_b.png",
+ "accelerated": "04_accelerated.png",
+ "tangent": "05_tangent.png",
+ "focus_dots_right": "06_focus_dots_right.png",
+ "swings": "07_swings.png",
+ "focus_slide_left": "08_focus_slide_left.png",
+ "focus_slide_right": "09_focus_slide_right.png",
+ "spatial": "10_spatial.png",
+ "spatial_swings": "11_spatial_swings.png",
+ "focus_red_left": "12_focus_red_left.png",
+ "focus_red_right": "13_focus_red_right.png",
+ "focus_red_both": "14_focus_red_both.png",
+ "temporal": "15_temporal.png",
+ "temporal_swings": "15_temporal.png",
+ "ending": "17_ending.png"
+}

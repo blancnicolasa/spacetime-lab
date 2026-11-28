@@ -183,7 +183,7 @@ CONE_PULSE_GROWTH = 1.5
 #   .
 #   [Square again]: the speed cancels once more,
 #   and x A squared minus t A squared equals d sigma squared:
-#   the red hyperbolas.
+#   [the red hyperbolas].
 #   .
 #   The space region of Galilean spacetime,
 #   squeezed into a single line at t equals zero,

@@ -1,0 +1,9 @@
+{
+ "opening": "00_opening.png",
+ "round_trip": "01_round_trip.png",
+ "fix": "02_fix.png",
+ "rescale": "03_rescale.png",
+ "counter": "04_counter.png",
+ "lands": "05_lands.png",
+ "heart": "06_heart.png"
+}

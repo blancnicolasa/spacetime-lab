@@ -1,0 +1,12 @@
+{
+ "opening": "00_opening.png",
+ "axes_pulse": "00_opening.png",
+ "trace": "02_trace.png",
+ "time_hidden": "03_time_hidden.png",
+ "vectors": "04_vectors.png",
+ "magnitude": "05_magnitude.png",
+ "steep": "06_steep.png",
+ "steady": "07_steady.png",
+ "direction": "08_direction.png",
+ "closing": "09_closing.png"
+}

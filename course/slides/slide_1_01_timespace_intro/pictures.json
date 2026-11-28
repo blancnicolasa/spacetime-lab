@@ -1,0 +1,11 @@
+{
+ "opening": "00_opening.png",
+ "time_pulse": "01_time_pulse.png",
+ "space_pulse": "02_space_pulse.png",
+ "race": "03_race.png",
+ "flows": "04_flows.png",
+ "instant": "05_instant.png",
+ "place": "06_place.png",
+ "history": "07_history.png",
+ "steeper": "08_steeper.png"
+}

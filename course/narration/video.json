@@ -1,0 +1,211 @@
+{
+ "video": "https://www.youtube.com/watch?v=_al6HVy9toc",
+ "seconds": 5017.298,
+ "slides": [
+  {
+   "slide": "slide_0_00_cover",
+   "start": 0.0,
+   "seconds": 10.0
+  },
+  {
+   "slide": "slide_0_01_outline",
+   "start": 10.0,
+   "seconds": 81.167
+  },
+  {
+   "slide": "slide_1_01_timespace_intro",
+   "start": 91.167,
+   "seconds": 83.567
+  },
+  {
+   "slide": "slide_1_02_classic_derivative",
+   "start": 174.733,
+   "seconds": 136.167
+  },
+  {
+   "slide": "slide_1_03_euclidean_velocity",
+   "start": 310.9,
+   "seconds": 104.567
+  },
+  {
+   "slide": "slide_1_04_timespace_velocity",
+   "start": 415.467,
+   "seconds": 98.533
+  },
+  {
+   "slide": "slide_1_04b_interlude",
+   "start": 514.0,
+   "seconds": 8.033
+  },
+  {
+   "slide": "slide_2_01_spacetime_model",
+   "start": 522.033,
+   "seconds": 167.333
+  },
+  {
+   "slide": "slide_2_02_galilean_transform",
+   "start": 689.366,
+   "seconds": 126.167
+  },
+  {
+   "slide": "slide_2_03_galilean_shear_transform",
+   "start": 815.533,
+   "seconds": 148.833
+  },
+  {
+   "slide": "slide_2_03b_interlude",
+   "start": 964.366,
+   "seconds": 8.033
+  },
+  {
+   "slide": "slide_2_04_spacetime_velocity",
+   "start": 972.399,
+   "seconds": 195.1
+  },
+  {
+   "slide": "slide_2_05_galilean_metric",
+   "start": 1167.499,
+   "seconds": 277.1
+  },
+  {
+   "slide": "slide_2_06_galilean_transformation_1",
+   "start": 1444.599,
+   "seconds": 179.433
+  },
+  {
+   "slide": "slide_2_06b_interlude",
+   "start": 1624.033,
+   "seconds": 8.033
+  },
+  {
+   "slide": "slide_3_01_light_speed_intro",
+   "start": 1632.066,
+   "seconds": 252.1
+  },
+  {
+   "slide": "slide_3_02_double_shear",
+   "start": 1884.166,
+   "seconds": 74.7
+  },
+  {
+   "slide": "slide_3_03_double_shear_metric",
+   "start": 1958.866,
+   "seconds": 184.167
+  },
+  {
+   "slide": "slide_3_04_lorentz_factor",
+   "start": 2143.032,
+   "seconds": 132.6
+  },
+  {
+   "slide": "slide_3_05_double_shear_fixed",
+   "start": 2275.632,
+   "seconds": 70.8
+  },
+  {
+   "slide": "slide_3_05b_interlude",
+   "start": 2346.432,
+   "seconds": 8.033
+  },
+  {
+   "slide": "slide_3_06_minkowski_metric_1",
+   "start": 2354.465,
+   "seconds": 187.5
+  },
+  {
+   "slide": "slide_3_07_minkowski_metric_2",
+   "start": 2541.965,
+   "seconds": 77.933
+  },
+  {
+   "slide": "slide_3_08_minkowski_transform_1",
+   "start": 2619.899,
+   "seconds": 149.567
+  },
+  {
+   "slide": "slide_3_09_minkowski_transform_2",
+   "start": 2769.465,
+   "seconds": 120.167
+  },
+  {
+   "slide": "slide_3_09b_interlude",
+   "start": 2889.632,
+   "seconds": 8.033
+  },
+  {
+   "slide": "slide_3_10_muon",
+   "start": 2897.665,
+   "seconds": 187.467
+  },
+  {
+   "slide": "slide_3_11_twin_paradox",
+   "start": 3085.132,
+   "seconds": 234.3
+  },
+  {
+   "slide": "slide_3_11b_interlude",
+   "start": 3319.432,
+   "seconds": 8.033
+  },
+  {
+   "slide": "slide_3_12_minkowski_acceleration",
+   "start": 3327.465,
+   "seconds": 253.4
+  },
+  {
+   "slide": "slide_3_13_minkowski_rapidity",
+   "start": 3580.865,
+   "seconds": 250.267
+  },
+  {
+   "slide": "slide_3_14_minkowski_uniform_acceleration",
+   "start": 3831.131,
+   "seconds": 79.5
+  },
+  {
+   "slide": "slide_3_15_minkowski_uniform_acceleration_2",
+   "start": 3910.631,
+   "seconds": 100.833
+  },
+  {
+   "slide": "slide_3_15b_interlude",
+   "start": 4011.465,
+   "seconds": 8.033
+  },
+  {
+   "slide": "slide_4_01_einstein_gravity",
+   "start": 4019.498,
+   "seconds": 107.5
+  },
+  {
+   "slide": "slide_4_02_schwarzschild_metric",
+   "start": 4126.998,
+   "seconds": 191.333
+  },
+  {
+   "slide": "slide_4_03_reverse_metric",
+   "start": 4318.331,
+   "seconds": 203.667
+  },
+  {
+   "slide": "slide_4_04_parallel_transport",
+   "start": 4521.998,
+   "seconds": 184.867
+  },
+  {
+   "slide": "slide_4_05_geodesics_in_spacetime",
+   "start": 4706.864,
+   "seconds": 181.4
+  },
+  {
+   "slide": "slide_4_06_newtons_apple",
+   "start": 4888.264,
+   "seconds": 82.7
+  },
+  {
+   "slide": "slide_5_00_back_cover",
+   "start": 4970.964,
+   "seconds": 46.333
+  }
+ ]
+}
