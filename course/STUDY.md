@@ -49,6 +49,12 @@ slide at the beat's end.
   ask how far into it the student is, if it matters.
 - **Words the student heard**: search the beats' `words`.
 
+`index.json` is large, about 280 KB. If you cannot read it in full, do not
+guess from the part you read: use the [slide list](slides/README.md)
+instead, which gives every slide's start in the video, then read the one
+slide's page, `slides/<slide>.md`, which holds the same beats, with their
+times, words and pictures.
+
 Read the slide's page (`page`) for its explanation: the narration is the
 course's first explanation, the explanation on the page often goes deeper.
 
